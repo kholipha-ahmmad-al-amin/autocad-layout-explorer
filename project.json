@@ -1,0 +1,17 @@
+{
+  "number": 409,
+  "name": "autocad-layout-explorer",
+  "title": "AutoCAD Layout Explorer",
+  "niche": "parametric small office layout",
+  "target_user": "CAD learners",
+  "primary_skill": "AutoCAD",
+  "secondary_skills": "Explorer, validation, documentation, privacy-aware sample data",
+  "stack": "design",
+  "kind": "design",
+  "workflow": "search, filter, and inspect relationships in a domain dataset for parametric small office layout.",
+  "input_data": "safe catalog or graph records",
+  "expected_output": "interactive explorer and selected detail",
+  "uniqueness": "Domain autocad-layout addresses parametric small office layout; workflow explorer uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 41,
+  "workflow_index": 9
+}
